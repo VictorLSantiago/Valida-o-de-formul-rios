@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Matrícula em curso</h1>
+        <form id="cadastro">
+            <p>
+                <label for="nome">Nome completo: </label>
+                <input type="text" name="nome" id="nome" class="">
+            </p>
+            <p>
+                <label for="cpf">CPF: </label>
+                <input type="text" name="" id="cpf">
+            </p>
+            <p>
+                <label for="email">E-mail: </label>
+                <input type="email" name="" id="email">
+            </p>
+        
+            <p>
+                <label for="nascimento">Data de nascimento: </label>
+                <input type="date" name="" id="nascimento">
+            </p>
+
+                <label for="curso">Curso: </label>
+                <p> 
+                    <input checked type="radio" name="curso" id="info">
+                    <label for="curso">Informática</label>
+                </p>
+
+                <p>
+                    <input type="radio" name="curso" id="quimica">
+                    <label for="curso">Química</label>
+                </p>
+                <p>
+                    <input type="radio" name="curso" id="edifica">
+                    <label for="curso">Edificações</label>
+                </p>
+
+            <p>
+                <label for="turno">Turno: </label>
+                <p>
+                    <input checked type="radio" name="turno" id="manha">
+                    <label for="curso">Manhã</label>
+                </p>
+                <p>
+                    <input type="radio" name="turno" id="tarde">
+                    <label for="curso">Tarde</label>
+                </p>
+                <p>
+                    <input type="radio" name="turno" id="noite">
+                    <label for="curso">Noite</label>
+                </p>
+            </p>
+
+            <p>
+                <label for="regulamento">Aceitar o regulamento: </label>
+                <input type="checkbox" name="" id="regulamento">
+            </p>
+
+            <input type="submit" value="Enviar" id="butao">
+        </form>
+        <p id="aviso"></p>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
